@@ -28,7 +28,6 @@ dependencies:
   - 'drupal:path'
   - 'drupal:responsive_image'
   - 'drupal:rest'
-  - 'drupal:search'
   - 'drupal:system'
   - 'drupal:taxonomy'
   - 'drupal:text'
