@@ -60,9 +60,14 @@
   padding: 1rem 1.4rem;
 }
 
+/* Keep the selected text color above the theme's a:link and a:visited rules. */
+.moody-mini-nav .moody-mini-nav__link,
+.moody-mini-nav .moody-mini-nav__panel-link {
+  color: var(--moody-mini-nav-text);
+}
+
 .moody-mini-nav__link,
 .moody-mini-nav__panel-link {
-  color: var(--moody-mini-nav-text);
   display: inline-block;
   letter-spacing: 0.02em;
   text-decoration: none;
@@ -74,7 +79,6 @@
 .moody-mini-nav__link:focus,
 .moody-mini-nav__panel-link:hover,
 .moody-mini-nav__panel-link:focus {
-  color: var(--moody-mini-nav-text);
   opacity: 0.84;
   text-decoration: none;
   transform: translateY(-1px);
